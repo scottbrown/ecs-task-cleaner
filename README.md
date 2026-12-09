@@ -91,7 +91,7 @@ task vet
 
 ## Requirements
 
-- Go 1.27.4+
+- Go 1.27.5+
 - AWS credentials configured (via profile, environment variables, or IAM role)
 - IAM permissions:
   - `ecs:ListTaskDefinitions`
